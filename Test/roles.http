@@ -1,0 +1,27 @@
+### CREATE role
+POST http://localhost:3000/roles
+Content-Type: application/json
+
+{
+  "name": "admin"
+}
+
+###
+
+### READ all roles
+GET http://localhost:3000/roles
+
+###
+
+### UPDATE role
+PUT http://localhost:3000/roles/1
+Content-Type: application/json
+
+{
+  "name": "staff"
+}
+
+###
+
+### DELETE role
+DELETE http://localhost:3000/roles/1
