@@ -1,0 +1,30 @@
+### CREATE : เพิ่มรายวิชา
+POST http://localhost:3000/api/courses
+Content-Type: application/json
+
+{
+  "CourseID": "CS101",
+  "CourseName": "Introduction to Programming",
+  "Credits": 3,
+  "Description": "Basic programming concepts",
+  "Semester": "1/2567"
+}
+
+### READ : ดูรายวิชาทั้งหมด
+GET http://localhost:3000/api/courses
+
+### READ : ดูรายวิชาตาม CourseID
+GET http://localhost:3000/api/courses/CS101
+
+### UPDATE : แก้ไขรายวิชา
+PUT http://localhost:3000/api/courses/CS101
+Content-Type: application/json
+
+{
+  "CourseName": "Intro to Programming",
+  "Credits": 4,
+  "Semester": "2/2567"
+}
+
+### DELETE : ลบรายวิชา
+DELETE http://localhost:3000/api/courses/CS101
